@@ -21,7 +21,7 @@ export default function Home() {
       <main>
         <section className="hero-section-container" id='Home'>
           <div className="hero-section-text">
-            <p id="intro-1" className="intro">Hi I am</p>
+            <span id="intro-1" className="intro">Hi I am</span>
             <p id="intro-2" className="intro">Aaysha Sheikh</p>
             <p id="intro-3" className="intro">Data Analyst</p>
             <p id="intro-4" className="intro">& Vibe Coder</p>

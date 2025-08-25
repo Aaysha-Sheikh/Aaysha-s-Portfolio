@@ -77,13 +77,17 @@ button{
 }
 
 .hero-section-container{
-    width: 72vw;
+    width: 100%;
     height: 76vh;
     display: flex;
     flex-direction: row;
 }
 
 .hero-section-text{
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    gap: 0vh;
     width: 43.2vw;
     height: 76vh;
     color: black;
@@ -96,14 +100,19 @@ button{
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 3vh;
+    gap:0;
     /* justify-content: center; */
 }
 
 .intro{
     font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    height: auto;
+    width: auto;
 }
 #intro-1{
+    height: 4vh;
     font-size:17px;
     font-family: "Poppins", system-ui;
     font-weight: 500;
@@ -112,30 +121,36 @@ button{
 }
 
 #intro-2{
+    height: 4vh;
     font-size: 17px;
     font-family: "Poppins", system-ui;
     font-weight: 500;
     font-style: normal;
     color: #D0637C;
-    margin-top: -3vh;
+    /* margin-top: -3vh; */
 }
 
 #intro-3{
+    height: 11vh;
+    display: flex;
     font-size: 60px;
     font-family: "Poppins", system-ui;
     font-weight: 600;
     font-style: normal;
-    margin-top: -4vh;
-    margin-left: -1vh;
+    align-items: center;
 }
 
 #intro-4{
+    height: 11vh;
+    display: flex;
     font-size: 60px;
     font-family: "Poppins", system-ui;
     font-weight: 600;
     font-style: normal;
-    margin-top: -14vh;
-    text-align:center;
+    /* margin-top: -14vh; */
+    /* text-align:center; */
+    align-items: center;
+    justify-content: center;
 }
 
 #intro-5{
@@ -144,7 +159,7 @@ button{
     font-weight: lighter;
     font-style: normal;
     text-align: justify;
-    margin-top: -10vh;
+    /* margin-top: -10vh; */
 }
 
 
@@ -177,7 +192,7 @@ button{
 }
 
 .section-2{
-    width: 72vw;
+    width: 100%;
     height: 100vh;
     display: flex;
     justify-content: center;
@@ -244,7 +259,7 @@ button{
     display: flex;
     flex-direction: column;
     gap: 3vh;
-    width: 80vw;
+    width: 100%;
     height: 76vh;
     /* margin-top: 17vh ; */
 }
@@ -314,7 +329,7 @@ button{
 .section-4{
     display: flex;
     flex-direction: column;
-    width: 80vw;
+    width: 100%;
     height: 115vh;
     text-align: center;
     justify-content: center;
@@ -518,3 +533,102 @@ button{
     font-weight: 100;
     font-size: 20px;
 }
+
+/* Mobile phones (up to 600px) */
+@media (max-width: 600px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+  }
+
+  .hero-section-container {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-section-text, 
+  .hero-section-image {
+    width: 90%;
+    height: auto;
+    text-align: center;
+  }
+
+  #intro-3, #intro-4 {
+    font-size: 32px;
+  }
+
+  #intro-5 {
+    font-size: 14px;
+    margin-top: 0;
+  }
+
+  .hero-img {
+    width: 220px;
+  }
+
+  .section-2,
+  .section-3,
+  .section-4,
+  .section-5,
+  .section-6 {
+    flex-direction: column;
+    width: 95%;
+    height: auto;
+  }
+
+  .section-3-item-3-1 {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  #project-img {
+    width: 90%;
+    height: auto;
+  }
+
+  footer img {
+    width: 40%;
+  }
+}
+
+/* Tablets (600px – 900px) */
+@media (min-width: 601px) and (max-width: 900px) {
+  nav {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .hero-section-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-section-text, .hero-section-image {
+    width: 80%;
+    height: auto;
+  }
+
+  #intro-3, #intro-4 {
+    font-size: 40px;
+  }
+
+  #intro-5 {
+    font-size: 15px;
+  }
+
+  .section-2,
+  .section-3,
+  .section-4 {
+    flex-direction: column;
+    width: 90%;
+    height: auto;
+  }
+
+  #project-img {
+    width: 70%;
+    height: auto;
+  }
+}
+
